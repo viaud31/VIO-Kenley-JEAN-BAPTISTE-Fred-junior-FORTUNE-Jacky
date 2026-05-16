@@ -3,3 +3,4 @@ Liy 2: Kreyasyon grafik yon banyè/afich pwofesyonèl avèk lojisyèl CorelDRAW.
 Liy 3: Kreyasyon ak manipilasyon tab nan yon baz de done avèk MySQL.
 Liy 4: Aprann devlopman web avèk estrikti ak baliz fondamantal yo nan HTML.
 Liy 5: Inisyalizasyon ak jesyon vèsyon pwojè a avèk kòmand de baz Git yo.
+fini
